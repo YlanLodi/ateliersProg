@@ -1,0 +1,189 @@
+Abou Dabi
+Abuja
+Accra
+Adamstown
+Addis-Abeba
+Alger
+Amman
+Amsterdam
+Andorre-la-Vieille
+Ankara
+Antananarivo
+Apia
+Asmara
+Asunción
+Athènes
+Bagdad
+Bakou
+Bamako
+Bandar Seri Begawan
+Bangkok
+Bangui
+Banjul
+Basseterre
+Belgrade
+Belmopan
+Berlin
+Berne
+Bichkek
+Bissau
+Bogota
+Brasilia
+Bratislava
+Brazzaville
+Bridgetown
+Bruxelles
+Bucarest
+Budapest
+Buenos Aires
+Le Caire
+Canberra
+Caracas
+La Valette
+Castries
+Chișinău
+Cockburn Town
+Colombo
+Conakry
+Copenhague
+Dakar
+Damas
+Dili
+Djibouti
+Doha
+Dodoma
+Dublin
+Douchanbé
+Dubaï
+Djouba
+Freetown
+Funafuti
+Gaborone
+Georgetown
+Guatemala
+Hanoï
+Harare
+Helsinki
+Honiara
+Islamabad
+Jakarta
+Kabul
+Kampala
+Katmandou
+Khartoum
+Kiev
+Kigali
+Kingston
+Kingstown
+Kinshasa
+Koweït
+Kuala Lumpur
+Kuito
+La Paz
+Libreville
+Lilongwe
+Lima
+Lisbonne
+Ljubljana
+Lomé
+Londres
+Longyearbyen
+Luanda
+Lusaka
+Luxembourg
+Madrid
+Majuro
+Malabo
+Malé
+Managua
+Manama
+Manille
+Maputo
+Maseru
+Mascate
+Mbabane
+Mexico
+Minsk
+Mogadiscio
+Monaco
+Monrovia
+Montevideo
+Moroni
+Moscou
+Nairobi
+Nassau
+Naypyidaw
+Ndjamena
+New Delhi
+Niamey
+Nicosie
+Nouakchott
+Noursoultan (Astana)
+Nouméa
+Oslo
+Ottawa
+Ouagadougou
+Palikir
+Panama
+Paramaribo
+Paris
+Pékin
+Phnom Penh
+Podgorica
+Port Louis
+Port Moresby
+Port-au-Prince
+Port-d’Espagne
+Porto-Novo
+Prague
+Praia
+Pretoria
+Pyongyang
+Quito
+Rabat
+Reykjavik
+Riga
+Riyad
+Rome
+Roseau
+Saint-Denis
+Saint-Georges
+Saint-John’s
+Saint-Marin
+San José
+San Salvador
+Sanaa
+Santiago
+Santo Domingo
+São Tomé
+Sarajevo
+Séoul
+Singapour
+Skopje
+Sofia
+Stockholm
+Sucre
+Suva
+Tallinn
+Tbilissi
+Tegucigalpa
+Téhéran
+Thimphou
+Tirana
+Tokyo
+Tripoli
+Tunis
+Vaduz
+La Valette
+Varsovie
+Vatican
+Victoria
+Vienne
+Vientiane
+Vilnius
+Washington
+Wellington
+Windhoek
+Yamoussoukro
+Yaoundé
+Zagreb
